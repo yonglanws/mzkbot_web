@@ -17,6 +17,7 @@
 | 项目名称                                                     | 功能说明          | 技术栈              |
 | :------------------------------------------------------- | :------------ | :--------------- |
 | [MySekaiStoryteller-API](https://github.com/yonglanws/MySekaiStoryteller-API) | Project SEKAI 风格无头 Live2D 剧情视频渲染API框架 | TypeScript + Node.js |
+| [OurNotes Render](https://github.com/yonglanws/ournotes-render) | Our Notes 风格无头 Live2D 剧情视频渲染框架 | JavaScript |
 
 
 ## 🧩 插件
@@ -36,6 +37,14 @@
 | [表情图库](https://github.com/yonglanws/astrbot_plugin_gallery) | 群聊表情图库分享插件（移植自 Lunabot） | Python |
 | [自动改群名](https://github.com/yonglanws/astrbot_plugin_change_group_name) | 识别消息中的五位数，自动将其作为白名单群聊的群名 ID 前缀 | Python |
 | [超长回复重试](https://github.com/yonglanws/astrbot_plugin_error_restart_chat) | 限制 LLM 回复长度，超限时自动按原配置重新生成，避免异常回复污染对话记录 | Python |
+| [人格切换](https://github.com/yonglanws/astrbot_plugin_persona_plus) | 人格切换插件，基于 mzkbot 设计 | Python |
+| [主动私聊](https://github.com/yonglanws/astrbot_plugin_proactive_chat) | 私聊主动消息插件，支持互动强度与拟人化层 | Python |
+| [Token 用量统计](https://github.com/yonglanws/astrbot_plugin_token_usage) | 统计近 7 天/近 30 天/累计 Token 消耗，生成 HTML 报表，支持定时推送群聊 | Python |
+| [PJSK 综合查询](https://github.com/yonglanws/astrbot_plugin_pjsk_function) | 世界计划国服/日服查询：查卡、查曲、查活动、查卡池、谱面预览与模拟抽卡 | Python |
+| [OurNotes 娱乐游戏](https://github.com/yonglanws/astrbot_plugin_on_games) | OurNotes 风格猜歌、猜卡面、猜曲绘娱乐游戏 | Python |
+| [OurNotes 查询](https://github.com/yonglanws/astrbot_plugin_bdon) | 邦多利（Our Notes）数据查询 | Python |
+| [OurNotes 签到](https://github.com/yonglanws/astrbot_plugin_on_signin) | OurNotes 风格签到系统 | Python |
+| [车站房间查询](https://github.com/yonglanws/astrbot_plugin_pjsk_station) | 查询 Sekai Station（国服）/ プロセカ Station（日服）实时房间列表，渲染为图片回复 | Python |
 
 ## 快速开始
 
